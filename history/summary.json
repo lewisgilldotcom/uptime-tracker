@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/lewisgill.com.ico",
     "slug": "lewisgill-com",
     "status": "down",
-    "uptime": "99.60%",
-    "uptimeDay": "47.81%",
-    "uptimeWeek": "92.54%",
-    "uptimeMonth": "94.70%",
-    "uptimeYear": "99.25%",
+    "uptime": "99.52%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "74.81%",
+    "uptimeMonth": "90.63%",
+    "uptimeYear": "98.91%",
     "time": 638,
     "timeDay": 0,
-    "timeWeek": 538,
-    "timeMonth": 1139,
+    "timeWeek": 542,
+    "timeMonth": 1158,
     "timeYear": 647,
     "dailyMinutesDown": {
       "2026-01-06": 33,
@@ -22,7 +22,8 @@
       "2026-07-22": 339,
       "2026-11-03": 1337,
       "2026-11-02": 235,
-      "2026-12-01": 752
+      "2026-12-02": 1209,
+      "2026-12-01": 1330
     }
   },
   {
@@ -31,7 +32,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "lddds-tf-2",
     "status": "down",
-    "uptime": "41.55%",
+    "uptime": "41.52%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -42,7 +43,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 862,
+      "2026-12-02": 1209,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -405,8 +407,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -421,8 +422,8 @@
     "uptimeMonth": "99.16%",
     "uptimeYear": "99.89%",
     "time": 116,
-    "timeDay": 96,
-    "timeWeek": 111,
+    "timeDay": 121,
+    "timeWeek": 114,
     "timeMonth": 116,
     "timeYear": 118,
     "dailyMinutesDown": {
@@ -443,9 +444,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 116,
-    "timeDay": 96,
-    "timeWeek": 109,
-    "timeMonth": 114,
+    "timeDay": 123,
+    "timeWeek": 113,
+    "timeMonth": 115,
     "timeYear": 118,
     "dailyMinutesDown": {
       "2026-10-19": 209
@@ -457,7 +458,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "peasantry-pleasantries-domain-resolution",
     "status": "down",
-    "uptime": "20.64%",
+    "uptime": "20.61%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -468,7 +469,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 862,
+      "2026-12-02": 1210,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -831,8 +833,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -841,7 +842,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "peasantry-pleasantries-direct",
     "status": "down",
-    "uptime": "20.65%",
+    "uptime": "20.61%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -852,7 +853,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 862,
+      "2026-12-02": 1210,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -1215,8 +1217,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -1225,7 +1226,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "vintage-story",
     "status": "down",
-    "uptime": "28.54%",
+    "uptime": "28.50%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1236,7 +1237,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 862,
+      "2026-12-02": 1210,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -1599,8 +1601,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   }
 ]
